@@ -1,0 +1,2 @@
+# servidor
+minezin de cria
